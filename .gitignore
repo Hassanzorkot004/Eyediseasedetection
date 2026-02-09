@@ -1,0 +1,13 @@
+# Ignore trained models
+backend/app/models/eye_disease_cnn.h5
+*.h5
+# Node
+node_modules/
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Models
+*.h5
